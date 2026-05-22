@@ -1,1 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
+@import './scss/reset.scss';
+@import './scss/variables.scss';
+@import './scss/btn.scss';
+@import './scss/animations.scss';
+
+//FONT
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;500;600;800&family=Roboto:wght@100;400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+html {
+  background-color: var(--primary-color);
+}
+
+main {
+  width: $middle-size;
+  margin: 0 auto;
+}
+

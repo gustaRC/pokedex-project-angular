@@ -1,0 +1,11 @@
+@import "./rem-calc.scss";
+
+$middle-size: rem-calc(600);
+
+:root {
+  --white: #fff;
+  --grey: #EFEFEFEF;
+
+  --primary-color: #262835;
+  --secondary-color: #ff5473;
+}
